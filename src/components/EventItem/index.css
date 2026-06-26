@@ -1,0 +1,20 @@
+/* Write your CSS here */
+.event-item-container {
+  text-align: left;
+  list-style-type: none;
+}
+.img {
+  width: 220px;
+}
+.event-name {
+  font-size: 20px;
+  color: white;
+}
+.event-location {
+  font-size: 15px;
+  color: white;
+}
+.btn {
+  border: none;
+  background-color: transparent;
+}

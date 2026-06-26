@@ -1,0 +1,41 @@
+/* Write your CSS here */
+.img {
+  width: 200px;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 50%;
+  padding: 10px;
+}
+.description {
+  font-size: 18px;
+  text-align: center;
+}
+.btns {
+  width: 120px;
+  height: 30px;
+  border-radius: 10px;
+  border: none;
+  color: white;
+  background-image: linear-gradient(to left, #0967d2, rgb(206, 19, 153));
+}
+.heads {
+  color: #64748b;
+  font-size: 23px;
+}
+
+.registered {
+  font-size: 23px;
+  color: black;
+}
+.desc {
+  color: #64748b;
+}
+.descri {
+  font-size: 20px;
+  font-weight: bold;
+  font-family: 'Roboto';
+}
